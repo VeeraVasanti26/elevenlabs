@@ -1,7 +1,7 @@
 {
   "name": "next-tts-clone",
   "version": "1.0.0",
-  "type": "module", 
+  "type": "module",
   "private": true,
   "scripts": {
     "dev": "next dev -p 3000",
